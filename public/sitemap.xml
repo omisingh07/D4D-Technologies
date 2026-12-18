@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>/</loc><priority>1.0</priority></url>
+  <url><loc>/about</loc><priority>0.8</priority></url>
+  <url><loc>/services</loc><priority>0.9</priority></url>
+  <url><loc>/services/custom-software-development</loc><priority>0.8</priority></url>
+  <url><loc>/services/web-development</loc><priority>0.8</priority></url>
+  <url><loc>/services/mobile-application-development</loc><priority>0.8</priority></url>
+  <url><loc>/services/ai-automation</loc><priority>0.8</priority></url>
+  <url><loc>/services/saas-development</loc><priority>0.8</priority></url>
+  <url><loc>/services/enterprise-technology-solutions</loc><priority>0.8</priority></url>
+  <url><loc>/portfolio</loc><priority>0.9</priority></url>
+  <url><loc>/portfolio/mysiya</loc><priority>0.9</priority></url>
+  <url><loc>/portfolio/sanamark</loc><priority>0.9</priority></url>
+  <url><loc>/portfolio/financeflow</loc><priority>0.8</priority></url>
+  <url><loc>/portfolio/luxecart</loc><priority>0.8</priority></url>
+  <url><loc>/portfolio/medicore</loc><priority>0.8</priority></url>
+  <url><loc>/portfolio/estatex</loc><priority>0.8</priority></url>
+  <url><loc>/portfolio/worksphere</loc><priority>0.8</priority></url>
+  <url><loc>/careers</loc><priority>0.7</priority></url>
+  <url><loc>/insights</loc><priority>0.8</priority></url>
+  <url><loc>/insights/architecture-first-ai-systems</loc><priority>0.7</priority></url>
+  <url><loc>/insights/multi-tenant-saas-foundations</loc><priority>0.7</priority></url>
+  <url><loc>/insights/high-craft-dark-ui-engineering</loc><priority>0.7</priority></url>
+  <url><loc>/contact</loc><priority>0.9</priority></url>
+  <url><loc>/privacy-policy</loc><priority>0.4</priority></url>
+  <url><loc>/terms</loc><priority>0.4</priority></url>
+</urlset>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" fill="none">
+  <rect width="960" height="560" rx="20" fill="#06080D" />
+  <rect x="1" y="1" width="958" height="558" rx="19" stroke="rgba(255,255,255,0.1)" stroke-width="2" />
+  <rect x="28" y="28" width="904" height="62" rx="14" fill="#0B0F17" stroke="rgba(255,255,255,0.08)" />
+  <text x="54" y="65" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="18" font-weight="600">FinanceFlow · Reconciliation Rules &amp; Approval Queue</text>
+  <rect x="756" y="45" width="154" height="28" rx="14" fill="rgba(34,211,238,0.12)" stroke="rgba(34,211,238,0.35)" />
+  <text x="833" y="63" text-anchor="middle" fill="#67E8F9" font-family="monospace" font-size="11">CONCEPT SCREEN 02</text>
+
+  <rect x="28" y="112" width="560" height="420" rx="14" fill="#0B0F17" stroke="rgba(255,255,255,0.08)" />
+  <text x="54" y="148" fill="#A1A1AA" font-family="monospace" font-size="12">AUTOMATED LEDGER STREAM</text>
+  <rect x="54" y="172" width="508" height="62" rx="10" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.07)" />
+  <circle cx="82" cy="203" r="10" fill="#22D3EE" fill-opacity="0.2" stroke="#22D3EE" />
+  <rect x="108" y="193" width="180" height="10" rx="5" fill="#F4F4F5" />
+  <rect x="108" y="211" width="110" height="7" rx="3.5" fill="#71717A" />
+  <rect x="448" y="191" width="94" height="24" rx="12" fill="rgba(34,211,238,0.14)" />
+
+  <rect x="54" y="248" width="508" height="62" rx="10" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.07)" />
+  <circle cx="82" cy="279" r="10" fill="#3B82F6" fill-opacity="0.2" stroke="#3B82F6" />
+  <rect x="108" y="269" width="210" height="10" rx="5" fill="#F4F4F5" />
+  <rect x="108" y="287" width="130" height="7" rx="3.5" fill="#71717A" />
+  <rect x="448" y="267" width="94" height="24" rx="12" fill="rgba(59,130,246,0.18)" />
+
+  <rect x="54" y="324" width="508" height="62" rx="10" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.07)" />
+  <circle cx="82" cy="355" r="10" fill="#22D3EE" fill-opacity="0.2" stroke="#22D3EE" />
+  <rect x="108" y="345" width="160" height="10" rx="5" fill="#F4F4F5" />
+  <rect x="108" y="363" width="142" height="7" rx="3.5" fill="#71717A" />
+  <rect x="448" y="343" width="94" height="24" rx="12" fill="rgba(34,211,238,0.14)" />
+
+  <rect x="54" y="400" width="508" height="62" rx="10" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.07)" />
+  <circle cx="82" cy="431" r="10" fill="#6366F1" fill-opacity="0.2" stroke="#818CF8" />
+  <rect x="108" y="421" width="194" height="10" rx="5" fill="#F4F4F5" />
+  <rect x="108" y="439" width="118" height="7" rx="3.5" fill="#71717A" />
+  <rect x="448" y="419" width="94" height="24" rx="12" fill="rgba(129,140,248,0.18)" />
+
+  <rect x="610" y="112" width="322" height="420" rx="14" fill="#0B0F17" stroke="rgba(34,211,238,0.22)" />
+  <text x="636" y="148" fill="#67E8F9" font-family="monospace" font-size="12">APPROVAL POLICY</text>
+  <rect x="636" y="176" width="270" height="120" rx="12" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.08)" />
+  <rect x="656" y="200" width="160" height="12" rx="6" fill="#FFFFFF" />
+  <rect x="656" y="224" width="220" height="8" rx="4" fill="#A1A1AA" />
+  <rect x="656" y="242" width="180" height="8" rx="4" fill="#71717A" />
+  <rect x="636" y="320" width="270" height="180" rx="12" fill="rgba(34,211,238,0.06)" stroke="rgba(34,211,238,0.2)" />
+  <rect x="656" y="348" width="140" height="10" rx="5" fill="#67E8F9" />
+  <rect x="656" y="374" width="226" height="8" rx="4" fill="#D4D4D8" />
+  <rect x="656" y="394" width="196" height="8" rx="4" fill="#A1A1AA" />
+  <rect x="656" y="438" width="128" height="36" rx="18" fill="#FFFFFF" />
+</svg>

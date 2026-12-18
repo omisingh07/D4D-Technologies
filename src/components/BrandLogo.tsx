@@ -15,7 +15,7 @@ export function BrandLogo({ compact = false }: BrandLogoProps) {
         className="shrink-0 drop-shadow-[0_0_12px_rgba(34,211,238,0.35)]"
       >
         <defs>
-          <linearGradient id="qyntriva-emblem-grad" x1="10" y1="10" x2="54" y2="54" gradientUnits="userSpaceOnUse">
+          <linearGradient id="d4d-emblem-grad" x1="10" y1="10" x2="54" y2="54" gradientUnits="userSpaceOnUse">
             <stop offset="0%" stopColor="#67E8F9" />
             <stop offset="50%" stopColor="#22D3EE" />
             <stop offset="100%" stopColor="#3B82F6" />
@@ -32,30 +32,25 @@ export function BrandLogo({ compact = false }: BrandLogoProps) {
           strokeWidth="1.5"
         />
         <path
-          d="M32 13C21.5066 13 13 21.5066 13 32C13 42.4934 21.5066 51 32 51C37.136 51 41.7955 48.961 45.2132 45.649"
-          stroke="url(#qyntriva-emblem-grad)"
+          d="M19 16H31C41.4934 16 49 23.1634 49 32C49 40.8366 41.4934 48 31 48H19V16Z"
+          stroke="url(#d4d-emblem-grad)"
           strokeWidth="3.5"
-          strokeLinecap="round"
+          strokeLinejoin="round"
         />
         <path
-          d="M49.5 32C49.5 23.625 43.62 16.625 35.75 14.875"
+          d="M27 25V33H37M34 24V40"
           stroke="#38BDF8"
-          strokeWidth="2.5"
+          strokeWidth="2.6"
           strokeLinecap="round"
-          strokeOpacity="0.65"
+          strokeLinejoin="round"
+          strokeOpacity="0.85"
         />
-        <path
-          d="M36 36L50 50"
-          stroke="url(#qyntriva-emblem-grad)"
-          strokeWidth="3.8"
-          strokeLinecap="round"
-        />
-        <circle cx="32" cy="32" r="4.5" fill="#22D3EE" />
+        <circle cx="34" cy="33" r="3.5" fill="#22D3EE" />
       </svg>
 
       <span className="flex flex-col leading-none text-left">
         <span className="text-sm sm:text-[15px] font-semibold tracking-[0.18em] text-white">
-          QYNTRIVA
+          D4D
         </span>
         {!compact && (
           <span className="mt-1 text-[9px] sm:text-[10px] font-mono tracking-[0.28em] text-cyan-300/80 uppercase">

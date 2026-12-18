@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#050505" />
+  <defs>
+    <radialGradient id="og-glow-l" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(180 315) rotate(90) scale(360 360)">
+      <stop stop-color="#22D3EE" stop-opacity="0.22" />
+      <stop offset="1" stop-color="#050505" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="og-glow-r" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1020 315) rotate(90) scale(360 360)">
+      <stop stop-color="#3B82F6" stop-opacity="0.22" />
+      <stop offset="1" stop-color="#050505" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="og-accent" x1="360" y1="240" x2="840" y2="390" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#67E8F9" />
+      <stop offset="50%" stop-color="#22D3EE" />
+      <stop offset="100%" stop-color="#3B82F6" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#og-glow-l)" />
+  <rect width="1200" height="630" fill="url(#og-glow-r)" />
+  <rect x="48" y="48" width="1104" height="534" rx="32" stroke="rgba(255,255,255,0.1)" stroke-width="1.5" fill="rgba(12,14,18,0.65)" />
+  <g transform="translate(556, 128)">
+    <rect x="0" y="0" width="88" height="88" rx="24" fill="#090B10" stroke="rgba(255,255,255,0.14)" stroke-width="2" />
+    <path d="M26 22H42C56.5 22 67 32 67 44C67 56 56.5 66 42 66H26V22Z" stroke="url(#og-accent)" stroke-width="4.5" stroke-linejoin="round" />
+    <path d="M37 34V45H51M47 33V55" stroke="#38BDF8" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="47" cy="45" r="4.5" fill="#22D3EE" />
+  </g>
+  <text x="600" y="286" text-anchor="middle" fill="#FFFFFF" font-family="Inter, Segoe UI, sans-serif" font-size="58" font-weight="700" letter-spacing="2">D4D TECHNOLOGIES</text>
+  <text x="600" y="346" text-anchor="middle" fill="url(#og-accent)" font-family="Inter, Segoe UI, sans-serif" font-size="32" font-weight="600" letter-spacing="1">Built Beyond Limits.</text>
+  <text x="600" y="424" text-anchor="middle" fill="#A1A1AA" font-family="Inter, Segoe UI, sans-serif" font-size="22">Software Engineering · Web &amp; Mobile Apps · AI &amp; Automation · SaaS &amp; Enterprise Systems</text>
+  <text x="600" y="514" text-anchor="middle" fill="#71717A" font-family="monospace" font-size="16" letter-spacing="3">[ GLOBAL DIGITAL ENGINEERING ]</text>
+</svg>

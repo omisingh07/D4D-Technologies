@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" fill="none">
+  <rect width="960" height="560" rx="20" fill="#06080D" />
+  <rect x="1" y="1" width="958" height="558" rx="19" stroke="rgba(255,255,255,0.1)" stroke-width="2" />
+  <rect x="28" y="26" width="904" height="60" rx="14" fill="#0B0F17" stroke="rgba(255,255,255,0.08)" />
+  <text x="54" y="62" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="18" font-weight="600">WorkSphere · Async Roadmap &amp; Decision Stream</text>
+  <rect x="752" y="42" width="156" height="28" rx="14" fill="rgba(129,140,248,0.16)" stroke="rgba(129,140,248,0.4)" />
+  <text x="830" y="60" text-anchor="middle" fill="#C7D2FE" font-family="monospace" font-size="11">CONCEPT SAAS OS</text>
+
+  <rect x="28" y="108" width="286" height="424" rx="16" fill="#0B0F17" stroke="rgba(255,255,255,0.08)" />
+  <text x="52" y="142" fill="#67E8F9" font-family="monospace" font-size="11">PLANNED</text>
+  <rect x="52" y="164" width="238" height="92" rx="12" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.08)" />
+  <rect x="52" y="272" width="238" height="92" rx="12" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.08)" />
+
+  <rect x="336" y="108" width="286" height="424" rx="16" fill="#0B0F17" stroke="rgba(34,211,238,0.22)" />
+  <text x="360" y="142" fill="#67E8F9" font-family="monospace" font-size="11">IN EXECUTION</text>
+  <rect x="360" y="164" width="238" height="106" rx="12" fill="rgba(34,211,238,0.09)" stroke="rgba(34,211,238,0.32)" />
+  <rect x="360" y="286" width="238" height="92" rx="12" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.08)" />
+
+  <rect x="644" y="108" width="288" height="424" rx="16" fill="#0B0F17" stroke="rgba(255,255,255,0.08)" />
+  <text x="668" y="142" fill="#A5B4FC" font-family="monospace" font-size="11">AI DECISION DIGEST</text>
+  <rect x="668" y="164" width="240" height="156" rx="12" fill="rgba(129,140,248,0.1)" stroke="rgba(129,140,248,0.28)" />
+  <rect x="668" y="338" width="240" height="156" rx="12" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.08)" />
+</svg>

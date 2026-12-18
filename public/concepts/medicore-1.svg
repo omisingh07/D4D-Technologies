@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" fill="none">
+  <rect width="960" height="560" rx="20" fill="#06080D" />
+  <rect x="1" y="1" width="958" height="558" rx="19" stroke="rgba(255,255,255,0.1)" stroke-width="2" />
+  <rect x="28" y="26" width="904" height="60" rx="14" fill="#0B0F17" stroke="rgba(255,255,255,0.08)" />
+  <text x="54" y="62" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="18" font-weight="600">MediCore · Practitioner Triage Queue</text>
+  <rect x="748" y="42" width="160" height="28" rx="14" fill="rgba(45,212,191,0.14)" stroke="rgba(45,212,191,0.35)" />
+  <text x="828" y="60" text-anchor="middle" fill="#5EEAD4" font-family="monospace" font-size="11">CONCEPT HEALTH UX</text>
+
+  <rect x="28" y="106" width="320" height="426" rx="16" fill="#0B0F17" stroke="rgba(255,255,255,0.08)" />
+  <text x="52" y="142" fill="#5EEAD4" font-family="monospace" font-size="11">INTAKE QUEUE</text>
+  <rect x="52" y="164" width="272" height="76" rx="12" fill="rgba(45,212,191,0.1)" stroke="rgba(45,212,191,0.35)" />
+  <rect x="72" y="186" width="146" height="10" rx="5" fill="#FFFFFF" />
+  <rect x="72" y="208" width="196" height="8" rx="4" fill="#99F6E4" fill-opacity="0.7" />
+
+  <rect x="52" y="256" width="272" height="76" rx="12" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.08)" />
+  <rect x="72" y="278" width="132" height="10" rx="5" fill="#E4E4E7" />
+  <rect x="72" y="300" width="174" height="8" rx="4" fill="#71717A" />
+
+  <rect x="52" y="348" width="272" height="76" rx="12" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.08)" />
+  <rect x="72" y="370" width="160" height="10" rx="5" fill="#E4E4E7" />
+  <rect x="72" y="392" width="150" height="8" rx="4" fill="#71717A" />
+
+  <rect x="368" y="106" width="564" height="426" rx="16" fill="#0B0F17" stroke="rgba(255,255,255,0.08)" />
+  <text x="396" y="142" fill="#A1A1AA" font-family="monospace" font-size="11">STRUCTURED CONSULTATION BRIEF</text>
+  <rect x="396" y="166" width="508" height="122" rx="12" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.08)" />
+  <rect x="420" y="192" width="220" height="14" rx="7" fill="#FFFFFF" />
+  <rect x="420" y="220" width="440" height="9" rx="4.5" fill="#A1A1AA" />
+  <rect x="420" y="242" width="380" height="9" rx="4.5" fill="#71717A" />
+
+  <rect x="396" y="308" width="244" height="196" rx="12" fill="rgba(14,165,233,0.08)" stroke="rgba(14,165,233,0.25)" />
+  <rect x="660" y="308" width="244" height="196" rx="12" fill="rgba(45,212,191,0.08)" stroke="rgba(45,212,191,0.25)" />
+</svg>

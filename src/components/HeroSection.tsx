@@ -1,3 +1,4 @@
+import { AppLink } from '../lib/router'
 import { ParticleWaveCanvas } from './ParticleWaveCanvas'
 
 export function HeroSection() {
@@ -15,7 +16,7 @@ export function HeroSection() {
         className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_62%_56%_at_50%_48%,rgba(5,5,5,0.88)_0%,rgba(5,5,5,0.45)_58%,rgba(5,5,5,0)_100%)]"
       />
 
-      {/* Subtle architectural corner grid accent */}
+      {/* Subtle architectural divider */}
       <div
         aria-hidden="true"
         className="pointer-events-none absolute inset-x-0 bottom-0 h-px bg-gradient-to-r from-transparent via-white/12 to-transparent"
@@ -29,7 +30,7 @@ export function HeroSection() {
         <div className="mb-7 inline-flex items-center gap-2.5 rounded-full border border-white/10 bg-white/[0.03] px-4 py-1.5 backdrop-blur-md">
           <span className="h-1.5 w-1.5 rounded-full bg-cyan-400 shadow-[0_0_10px_#22d3ee]" />
           <span className="font-mono text-[11px] tracking-[0.22em] text-zinc-300 uppercase">
-            QYNTRIVA TECHNOLOGIES • GLOBAL DIGITAL ENGINEERING
+            D4D TECHNOLOGIES • BUILT BEYOND LIMITS.
           </span>
         </div>
 
@@ -38,34 +39,35 @@ export function HeroSection() {
         </h1>
 
         <p className="mt-6 max-w-2xl text-base leading-relaxed text-zinc-300 sm:text-lg sm:leading-relaxed">
-          Your technology partner for software, AI and digital innovation. From
-          concept to launch and beyond.
+          D4D Technologies builds custom software, high-velocity web and mobile
+          applications, AI automation systems, and scalable SaaS platforms for
+          ambitious Indian and international teams.
         </p>
 
         <div className="mt-10 flex flex-col sm:flex-row items-center gap-4">
-          <a
-            href="#contact"
+          <AppLink
+            to="/contact"
             className="btn-primary-white inline-flex items-center justify-center gap-2.5 rounded-full px-8 py-4 text-sm sm:text-base font-semibold tracking-tight"
           >
-            <span>Start Your Journey</span>
+            <span>Start a Project</span>
             <span aria-hidden="true" className="text-sm">
               ↗
             </span>
-          </a>
+          </AppLink>
 
-          <a
-            href="#portfolio"
+          <AppLink
+            to="/services"
             className="inline-flex items-center justify-center gap-2 rounded-full border border-white/14 bg-white/[0.03] px-7 py-4 text-sm sm:text-base font-medium text-zinc-200 backdrop-blur-md transition-colors hover:border-cyan-400/40 hover:bg-white/[0.06] hover:text-white"
           >
-            <span>Explore Concept Works</span>
-          </a>
+            <span>Explore Services</span>
+          </AppLink>
         </div>
       </div>
 
       {/* Bottom Scroll Cue + Reference-inspired subtle framing */}
       <div className="relative z-10 mx-auto flex w-full max-w-6xl items-end justify-between pt-8">
         <span className="hidden md:inline-block font-mono text-[11px] tracking-[0.2em] text-zinc-500 uppercase">
-          [ SOFTWARE · AI · CLOUD ]
+          [ SOFTWARE · AI · SAAS ]
         </span>
 
         <a

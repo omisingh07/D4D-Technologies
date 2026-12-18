@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" fill="none">
+  <rect width="960" height="560" rx="20" fill="#06080D" />
+  <rect x="1" y="1" width="958" height="558" rx="19" stroke="rgba(255,255,255,0.1)" stroke-width="2" />
+  <rect x="28" y="28" width="904" height="60" rx="14" fill="#0B0F17" stroke="rgba(255,255,255,0.08)" />
+  <text x="54" y="64" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="17" font-weight="600">LuxeCart · Multi-Region Edge Checkout</text>
+  <rect x="756" y="44" width="152" height="28" rx="14" fill="rgba(56,189,248,0.14)" stroke="rgba(56,189,248,0.35)" />
+  <text x="832" y="62" text-anchor="middle" fill="#7DD3FC" font-family="monospace" font-size="11">CONCEPT SCREEN 02</text>
+
+  <rect x="28" y="110" width="530" height="422" rx="16" fill="#0B0F17" stroke="rgba(255,255,255,0.08)" />
+  <text x="56" y="148" fill="#A1A1AA" font-family="monospace" font-size="12">DELIVERY &amp; LOCALIZED CURRENCY</text>
+  <rect x="56" y="172" width="474" height="52" rx="10" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.1)" />
+  <rect x="56" y="240" width="228" height="52" rx="10" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.1)" />
+  <rect x="302" y="240" width="228" height="52" rx="10" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.1)" />
+  <rect x="56" y="312" width="474" height="84" rx="12" fill="rgba(56,189,248,0.08)" stroke="rgba(56,189,248,0.32)" />
+  <rect x="80" y="336" width="180" height="12" rx="6" fill="#E0F2FE" />
+  <rect x="80" y="360" width="280" height="8" rx="4" fill="#7DD3FC" fill-opacity="0.7" />
+  <rect x="56" y="432" width="210" height="46" rx="23" fill="#FFFFFF" />
+
+  <rect x="580" y="110" width="352" height="422" rx="16" fill="#0B0F17" stroke="rgba(255,255,255,0.08)" />
+  <text x="606" y="148" fill="#A1A1AA" font-family="monospace" font-size="12">ORDER SUMMARY</text>
+  <rect x="606" y="176" width="300" height="72" rx="10" fill="rgba(255,255,255,0.03)" />
+  <rect x="606" y="264" width="300" height="72" rx="10" fill="rgba(255,255,255,0.03)" />
+  <line x1="606" y1="370" x2="906" y2="370" stroke="rgba(255,255,255,0.1)" />
+  <rect x="606" y="396" width="140" height="12" rx="6" fill="#A1A1AA" />
+  <rect x="820" y="396" width="86" height="14" rx="7" fill="#FFFFFF" />
+  <rect x="606" y="434" width="120" height="10" rx="5" fill="#71717A" />
+  <rect x="836" y="434" width="70" height="10" rx="5" fill="#7DD3FC" />
+</svg>

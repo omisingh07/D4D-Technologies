@@ -1,4 +1,5 @@
 import { ABOUT_CONTENT } from '../data/siteContent'
+import { AppLink } from '../lib/router'
 import { SectionHeading } from './SectionHeading'
 
 export function AboutSection() {
@@ -18,9 +19,9 @@ export function AboutSection() {
         <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:items-start">
           <div className="lg:col-span-5">
             <SectionHeading
-              eyebrow="[ 02 / ABOUT QYNTRIVA ]"
+              eyebrow="[ 02 / ABOUT D4D ]"
               title="Engineering clarity for the next wave of digital products."
-              subtitle="QYNTRIVA TECHNOLOGIES is an international technology studio focused on building dependable software, intelligent automation, and modern digital platforms."
+              subtitle="D4D Technologies is an international technology studio focused on building dependable software, intelligent automation, and modern digital platforms."
             />
 
             <div className="mt-8 rounded-2xl border border-white/10 bg-white/[0.02] p-6">
@@ -32,6 +33,13 @@ export function AboutSection() {
                 the surface with effortless simplicity on the screen. We treat design,
                 code quality, and AI readiness as one unified discipline.
               </p>
+              <AppLink
+                to="/about"
+                className="mt-5 inline-flex items-center gap-1.5 text-sm font-medium text-cyan-300 hover:text-cyan-200 transition-colors"
+              >
+                <span>About D4D &amp; Core Values</span>
+                <span aria-hidden="true">↗</span>
+              </AppLink>
             </div>
           </div>
 

@@ -1,15 +1,19 @@
 import { useEffect, useState } from 'react'
+import { AppLink } from '../lib/router'
+import { useRouter } from '../lib/routerContext'
 import { BrandLogo } from './BrandLogo'
 
 const NAV_ITEMS = [
-  { label: 'Home', href: '#home' },
-  { label: 'Services', href: '#services' },
-  { label: 'Portfolio', href: '#portfolio' },
-  { label: 'About', href: '#about' },
-  { label: 'Contact', href: '#contact' },
+  { label: 'Home', to: '/' },
+  { label: 'Services', to: '/services' },
+  { label: 'Portfolio', to: '/portfolio' },
+  { label: 'About', to: '/about' },
+  { label: 'Insights', to: '/insights' },
+  { label: 'Contact', to: '/contact' },
 ] as const
 
 export function Navbar() {
+  const { pathname } = useRouter()
   const [mobileOpen, setMobileOpen] = useState(false)
   const [scrolled, setScrolled] = useState(false)
 
@@ -32,6 +36,11 @@ export function Navbar() {
     return () => window.removeEventListener('keydown', onKeyDown)
   }, [])
 
+  const isActive = (to: string) => {
+    if (to === '/') return pathname === '/'
+    return pathname === to || pathname.startsWith(`${to}/`)
+  }
+
   return (
     <header className="fixed inset-x-0 top-0 z-50 px-4 sm:px-6 pt-4 sm:pt-5 pointer-events-none">
       <div className="mx-auto max-w-6xl pointer-events-auto">
@@ -41,38 +50,44 @@ export function Navbar() {
             scrolled ? 'bg-[#090B10]/85 border-white/15 shadow-2xl' : ''
           }`}
         >
-          <a
-            href="#home"
-            aria-label="QYNTRIVA TECHNOLOGIES Home"
+          <AppLink
+            to="/"
+            aria-label="D4D Technologies Home"
             className="focus:outline-none focus-visible:ring-2 focus-visible:ring-cyan-400 rounded-lg"
             onClick={() => setMobileOpen(false)}
           >
             <BrandLogo />
-          </a>
+          </AppLink>
 
-          <ul className="hidden lg:flex items-center gap-7 text-sm font-medium text-zinc-300">
-            {NAV_ITEMS.map((item) => (
-              <li key={item.href}>
-                <a
-                  href={item.href}
-                  className="relative py-1 transition-colors duration-200 hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-cyan-400 rounded"
-                >
-                  {item.label}
-                </a>
-              </li>
-            ))}
+          <ul className="hidden lg:flex items-center gap-6 text-sm font-medium text-zinc-300">
+            {NAV_ITEMS.map((item) => {
+              const active = isActive(item.to)
+              return (
+                <li key={item.to}>
+                  <AppLink
+                    to={item.to}
+                    aria-current={active ? 'page' : undefined}
+                    className={`relative py-1 transition-colors duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-cyan-400 rounded ${
+                      active ? 'text-cyan-300' : 'hover:text-white'
+                    }`}
+                  >
+                    {item.label}
+                  </AppLink>
+                </li>
+              )
+            })}
           </ul>
 
           <div className="flex items-center gap-3">
-            <a
-              href="#contact"
+            <AppLink
+              to="/contact"
               className="btn-primary-white hidden sm:inline-flex items-center gap-1.5 rounded-full px-5 py-2 text-sm font-semibold tracking-tight"
             >
               <span>Let&apos;s Talk</span>
               <span aria-hidden="true" className="text-xs">
                 ↗
               </span>
-            </a>
+            </AppLink>
 
             <button
               type="button"
@@ -115,27 +130,35 @@ export function Navbar() {
             className="glass-nav mt-2 rounded-2xl p-4 lg:hidden animate-in fade-in"
           >
             <ul className="flex flex-col gap-1">
-              {NAV_ITEMS.map((item) => (
-                <li key={item.href}>
-                  <a
-                    href={item.href}
-                    onClick={() => setMobileOpen(false)}
-                    className="block rounded-xl px-4 py-2.5 text-sm font-medium text-zinc-200 hover:bg-white/8 hover:text-white transition-colors"
-                  >
-                    {item.label}
-                  </a>
-                </li>
-              ))}
+              {NAV_ITEMS.map((item) => {
+                const active = isActive(item.to)
+                return (
+                  <li key={item.to}>
+                    <AppLink
+                      to={item.to}
+                      aria-current={active ? 'page' : undefined}
+                      onClick={() => setMobileOpen(false)}
+                      className={`block rounded-xl px-4 py-2.5 text-sm font-medium transition-colors ${
+                        active
+                          ? 'bg-cyan-400/12 text-cyan-300'
+                          : 'text-zinc-200 hover:bg-white/8 hover:text-white'
+                      }`}
+                    >
+                      {item.label}
+                    </AppLink>
+                  </li>
+                )
+              })}
             </ul>
             <div className="mt-3 pt-3 border-t border-white/10">
-              <a
-                href="#contact"
+              <AppLink
+                to="/contact"
                 onClick={() => setMobileOpen(false)}
                 className="btn-primary-white flex w-full items-center justify-center gap-1.5 rounded-full px-5 py-2.5 text-sm font-semibold"
               >
-                <span>Let&apos;s Talk</span>
+                <span>Start a Project</span>
                 <span aria-hidden="true">↗</span>
-              </a>
+              </AppLink>
             </div>
           </div>
         )}

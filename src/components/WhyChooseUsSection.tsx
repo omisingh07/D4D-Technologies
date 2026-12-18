@@ -6,7 +6,7 @@ export function WhyChooseUsSection() {
     <section className="relative border-t border-white/8 bg-[#07080B] py-24 sm:py-28 px-4 sm:px-6">
       <div className="mx-auto max-w-6xl">
         <SectionHeading
-          eyebrow="[ 04 / WHY QYNTRIVA ]"
+          eyebrow="[ 04 / WHY D4D ]"
           title="Built for teams who value craft, speed, and longevity."
           subtitle="No inflated vanity metrics—just disciplined engineering, honest collaboration, and software engineered to hold up in production."
           align="center"
