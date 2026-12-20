@@ -96,9 +96,28 @@ export const FLAGSHIP_PRODUCTS: ProductProject[] = [
       'Flutter / Dart',
       'youtubei.js',
     ],
-    screenshots: [],
-    screenshotEmptyNote:
-      'No static UI screenshots are stored in the MYSIYA repository yet. The real project logo above and module details come directly from the MYSIYA codebase.',
+    screenshots: [
+      {
+        src: '/products/mysiya-home.png',
+        alt: 'MYSIYA music streaming platform home screen showing sidebar navigation, hero banner, mood categories, liked playlists, and mini player',
+        caption: 'Application Screen 01 — Home discovery, mood categories, liked playlists & mini player',
+      },
+      {
+        src: '/products/mysiya-explore.png',
+        alt: 'MYSIYA Explore page displaying search bar, categories and artists tabs, and curated featured playlists grid',
+        caption: 'Application Screen 02 — Explore MYSIYA with featured playlists & genre discovery',
+      },
+      {
+        src: '/products/mysiya-mood.png',
+        alt: 'MYSIYA Mood-Based Discovery view showing selectable vibe cards including Chill & LoFi, Workout, Study, Road Trip, and Night Drive',
+        caption: 'Application Screen 03 — Mood-Based Discovery for vibe-driven listening',
+      },
+      {
+        src: '/products/mysiya-player.png',
+        alt: 'MYSIYA full-screen audio player modal with vinyl artwork ring, spectrum visualizer, playback controls, and queue toggle',
+        caption: 'Application Screen 04 — Full-screen audio player with spectrum visualizer',
+      },
+    ],
     links: {
       github: {
         label: 'View GitHub Repository',
@@ -188,11 +207,94 @@ export const FLAGSHIP_PRODUCTS: ProductProject[] = [
         alt: 'SANAMARK Behavioral Shadow Account comparing original vs counterfactual PnL diagnostics',
         caption: 'Application Screen 04 — Behavioral diagnostics & counterfactual Shadow Account',
       },
+      {
+        src: '/products/sanamark-backtest.png',
+        alt: 'SANAMARK Backtesting and Monte Carlo engine showing strategy metrics and equity curve',
+        caption: 'Application Screen 05 — Backtesting & Monte Carlo performance curve',
+      },
     ],
     links: {
       github: {
         label: 'View GitHub Repository',
         url: 'https://github.com/omisingh07/Anamark',
+      },
+    },
+    accentColor: 'emerald',
+  },
+  {
+    slug: 'pandit-cricket-club',
+    name: 'Pandit Cricket Club',
+    tagline: 'Live Tournament Hub & Scoring Platform',
+    category: 'Sports Technology / Web Platform',
+    statusLabel: 'Live Product · Production',
+    statusNote:
+      'Live digital tournament platform for Pandit Cricket Club Bhairopur Dubey (PCC), deployed on Vercel with Supabase storage and real-time tournament management workflows.',
+    logoSrc: '/products/pcc-logo.png',
+    logoAlt: 'Pandit Cricket Club Bhairopur Dubey (PCC) logo',
+    summary:
+      'An official digital cricket tournament platform featuring live ball-by-ball scores, fixtures, standings, knockout brackets, verified team rosters, bilingual English/Hindi support, and online team registration.',
+    overview:
+      'Pandit Cricket Club (PCC) brings complete tournament operations online for players, captains, and supporters—combining live match coverage, schedule publishing, standings with net run rate, knockout progression, announcements, and self-service team registration in one mobile-first web experience.',
+    architectureSummary:
+      'Deployed as a Next.js web application on Vercel with Supabase backend/media storage for tournament assets, live match data, announcements, standings, and authenticated organizer management.',
+    implementedFeatures: [
+      {
+        title: 'Live Scoring & Match Coverage',
+        items: [
+          'Dedicated Live Match view for real-time ball-by-ball scoring and match updates',
+          'Upcoming fixtures, published match schedules, and recent match results feeds',
+          'League standings table tracking matches played, wins, points, and Net Run Rate (NRR)',
+        ],
+      },
+      {
+        title: 'Tournament Operations & Brackets',
+        items: [
+          'Interactive knockout bracket view tracking progression across tournament rounds',
+          'Verified teams & squads directory alongside batting and bowling statistics leaderboards',
+          'Dedicated Rules page covering official rule-out and underarm tournament guidelines',
+        ],
+      },
+      {
+        title: 'Registration & Community Access',
+        items: [
+          'Online team registration portal (/register) with direct hero promotion and QR-ready flow',
+          'Public announcements feed and quick league-sharing controls',
+          'Sign-in portal (/login) supporting organizer and authenticated access workflows',
+        ],
+      },
+      {
+        title: 'Bilingual & Mobile-First Experience',
+        items: [
+          'Built-in English / Hindi language toggle directly in the top navigation bar',
+          'Responsive dark sports-themed UI optimized for mobile supporters and desktop viewers',
+          'Cloud-hosted tournament banners and brand media via Supabase Storage',
+        ],
+      },
+    ],
+    stack: [
+      'Next.js',
+      'React',
+      'Supabase',
+      'Vercel',
+      'Responsive Web',
+      'i18n (EN / HI)',
+    ],
+    screenshots: [
+      {
+        src: '/products/pcc-home.png',
+        alt: 'Pandit Cricket Club live homepage featuring 2026-27 championship banner, prize summary, format info, and bilingual navigation bar',
+        caption: 'Live Screen 01 — Championship hero banner, registration CTA & tournament overview',
+      },
+      {
+        src: '/products/pcc-section-2.png',
+        alt: 'Pandit Cricket Club homepage sections showing upcoming fixtures, recent results, standings table with NRR, announcements, and quick links',
+        caption: 'Live Screen 02 — Fixtures, results, standings (NRR), announcements & tournament hub links',
+      },
+    ],
+    links: {
+      live: {
+        label: 'Visit Live Website',
+        url: 'https://panditcricketclub.vercel.app/',
       },
     },
     accentColor: 'emerald',

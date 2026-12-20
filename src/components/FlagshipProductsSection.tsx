@@ -22,7 +22,7 @@ export function FlagshipProductsSection() {
         </div>
       </div>
 
-      <div className="grid grid-cols-1 gap-8 lg:grid-cols-2">
+      <div className="grid grid-cols-1 gap-7 md:grid-cols-2 xl:grid-cols-3">
         {FLAGSHIP_PRODUCTS.map((product) => {
           const previewShot = product.screenshots[0]
           return (
@@ -64,7 +64,7 @@ export function FlagshipProductsSection() {
 
                   <div className="absolute inset-x-0 top-0 p-5 flex items-center justify-between gap-2">
                     <span className="rounded-full border border-emerald-400/35 bg-[#050807]/85 px-3 py-1 font-mono text-[10px] tracking-[0.16em] text-emerald-300 uppercase backdrop-blur-md">
-                      Flagship Product
+                      {product.links.live ? 'Live Product' : 'Flagship Product'}
                     </span>
                     <span className="rounded-full border border-white/12 bg-[#050505]/80 px-3 py-1 font-mono text-[10px] tracking-[0.12em] text-zinc-300 uppercase backdrop-blur-md">
                       {product.category.split(' / ')[0]}

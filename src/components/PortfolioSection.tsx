@@ -14,7 +14,7 @@ export function PortfolioSection() {
           <SectionHeading
             eyebrow="[ 03 / OUR PORTFOLIO & PRODUCTS ]"
             title="Flagship products and concept architecture."
-            subtitle="Explore D4D Technologies' in-house digital products—MYSIYA and SANAMARK—alongside architectural concept studies across core industries."
+            subtitle="Explore D4D Technologies' live products and flagships—MYSIYA, SANAMARK, and Pandit Cricket Club—alongside architectural concept studies across core industries."
           />
 
           <AppLink

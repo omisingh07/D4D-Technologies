@@ -8,8 +8,8 @@ import { PageShell } from './PageShell'
 export function PortfolioPage() {
   usePageMeta({
     title: 'Portfolio & Products | D4D Technologies',
-    description:
-      'Explore D4D Technologies flagship products MYSIYA and SANAMARK alongside concept & demo case studies across Fintech, E-commerce, Healthcare, Real Estate, and Productivity.',
+      description:
+        'Explore D4D Technologies products—MYSIYA, SANAMARK, and Pandit Cricket Club—alongside concept & demo case studies across core industries.',
   })
 
   const industries = ['All', ...PORTFOLIO_CONCEPTS.map((p) => p.industry)]
@@ -24,7 +24,7 @@ export function PortfolioPage() {
     <PageShell
       eyebrow="[ PORTFOLIO & PRODUCTS ]"
       title="Flagship products and architectural concept studies."
-      subtitle="D4D Technologies builds in-house digital products—MYSIYA and SANAMARK—alongside original concept and demo studies across five core industries."
+      subtitle="D4D Technologies builds digital products and live web platforms—MYSIYA, SANAMARK, and Pandit Cricket Club—alongside original concept studies across five core industries."
       badge="Products & Concept Studies"
       backTo={{ label: 'Back to Home', to: '/' }}
     >
